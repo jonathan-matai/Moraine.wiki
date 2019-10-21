@@ -126,8 +126,6 @@ In the same way, all Shader Stages are desribed:
 
 `"lineWidth"` : The line width in pixels
 
-`"antiAliasing"` : Specifies whether MSAA is on (1 = off, 2 = MSAAx2, 4 = MSAAx4, ...)
-
 `"multiSampling"` : A value between 0 and 1 describing how strong textures should be smoothed. Requires MSAA to be enabled.
 
 `"depthTest"` : If depth buffering is used, set this to `true` otherwise to `false`
