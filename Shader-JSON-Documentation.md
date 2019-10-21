@@ -18,7 +18,8 @@ Vertex input is defined in the following struct
                 "offset": 16
             }
         ],
-        "inputRate": "vertex"
+        "inputRate": "vertex",
+        "stride": 20
     },
     {
         "locations":
@@ -28,13 +29,15 @@ Vertex input is defined in the following struct
                 "offset": 0
             }
         ],
-        "inputRate": "instance"
+        "inputRate": "instance",
+        "stride": 64
     }
 ]
 ```
 `"vertexBindings"` is an array of structs containig following members
 - `"locations"` is an array of locations
 - `"inputRate"` Specifies whether this input changes per Vertex `"vertex"` or per Instance `"instance"`
+- `"stride"` is the stride between each vertex
 
 `"locations"` is an array of structs containing following members
 - `"type"` is the type of the variable
