@@ -53,6 +53,7 @@ Descriptor input is defined in the following struct
             "type": "combinedImageSampler",
             "elementCount": 3,
             "stage": "fragmentShader"
+            "unnormalizedUVs": true
         },
         {
             "type": "uniformBuffer",
@@ -75,6 +76,7 @@ Each descriptor set is an array of bindings.
 - `"type"` is the type of the variable
 - `"elementCount"` is the array size for arrays. If this field is not defined, one element is created
 - `"stage"` is the Shader Stage the binding is used in
+- `"unnormalizedUVs"`: When set to true, UVs are given in pexels not normalized
 
 
 ### Variable Types
