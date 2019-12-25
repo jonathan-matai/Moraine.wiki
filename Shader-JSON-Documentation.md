@@ -56,7 +56,7 @@ Descriptor input is defined in the following struct
             "unnormalizedUVs": true
         },
         {
-            "type": "uniformBuffer",
+            "type": "constantBuffer",
             "stage": "fragmentShader"
         }
     ],
@@ -88,7 +88,8 @@ Each descriptor set is an array of bindings.
 - **"uint"**:     an unsigned integer
 - **"floatNxM"**: a N by M float matrix
 - **"combinedImageSampler"** a combined image sampler
-- **"uniformBuffer"** a uniform buffer
+- **"constantBuffer"** a constant buffer
+- **"constantArray"** a constant buffer array
 - **"storageBuffer"** a storage buffer
 
 ## Shader Stages
